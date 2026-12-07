@@ -19,10 +19,14 @@
 
 ### Acknowledgements
 This project would not exist without the hard work of: 
-Authors of the White et al connectome: White, J.G., Southgate, E., Thomson, J.N. & Brenner, S.
-Authors of the Witvliet et al connectome: Witvliet, D., Mulcahy, B., Mitchell, J.K., Meirovitch, Y., Berger, D.R., Wu, Y., Liu, Y., Koh, W.X., Parvathala, R., Holmyard, D., Schalek, R.L., Shavit, N., Chisholm, A.D., Lichtman, J.W., Samuel, A.D.T. & Zhen, M.
-Authors of the signal propagation dataset: Randi, F., Sharma, A.K., Dvali, S. & Leifer, A.M.
-Authors of the synapse polarity dataset: Fenyves, B.G., Szilágyi, G.S., Vassy, Z., Sőti, C. & Csermely, P.
+
+The authors of the White et al connectome: White, J.G., Southgate, E., Thomson, J.N. & Brenner, S.
+
+The authors of the Witvliet et al connectome: Witvliet, D., Mulcahy, B., Mitchell, J.K., Meirovitch, Y., Berger, D.R., Wu, Y., Liu, Y., Koh, W.X., Parvathala, R., Holmyard, D., Schalek, R.L., Shavit, N., Chisholm, A.D., Lichtman, J.W., Samuel, A.D.T. & Zhen, M.
+
+The authors of the signal propagation dataset: Randi, F., Sharma, A.K., Dvali, S. & Leifer, A.M.
+
+The authors of the synapse polarity dataset: Fenyves, B.G., Szilágyi, G.S., Vassy, Z., Sőti, C. & Csermely, P.
 
 Special thanks to Sophie Dvali and Andrew Leifer for their correspondence and access to full-body C. elegans data.
 
