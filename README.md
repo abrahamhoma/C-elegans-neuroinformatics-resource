@@ -18,8 +18,8 @@
 | 7     | Randi OCC (full body) | Number of stimulation trials performed on a neuron pair                                   | -                                                                    | 0                         | 24075             |                                                                                                                                                                  |
 
 ### Papers
-White et al - https://doi.org/10.1038/s41586-021-03778-8
-Witvliet et al - https://www.nature.com/articles/s41586-021-03778-8
+White et al - https://doi.org/10.1098/rstb.1986.0056
+Witvliet et al - https://doi.org/10.1038/s41586-021-03778-8
 Fenyves et al - https://doi.org/10.1371/journal.pcbi.1007974
 Randi et al - https://doi.org/10.1038/s41586-023-06683-4
 
