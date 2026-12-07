@@ -17,5 +17,11 @@
 | 6     | Randi 1-q (full body) | 1-q, where q is false discovery rate of finding a functional connection between 2 neurons | -                                                                    | 0                         | 24075             | 1 - q > 0.95 means that a two neurons are functionally connected. There are 1310 neuron pairs with 1 - q > 0.95.                                                 |
 | 7     | Randi OCC (full body) | Number of stimulation trials performed on a neuron pair                                   | -                                                                    | 0                         | 24075             |                                                                                                                                                                  |
 
+### Papers
+White et al - https://doi.org/10.1038/s41586-021-03778-8
+Witvliet et al - https://www.nature.com/articles/s41586-021-03778-8
+Fenyves et al - https://doi.org/10.1371/journal.pcbi.1007974
+Randi et al - https://doi.org/10.1038/s41586-023-06683-4
+
 
 
