@@ -17,11 +17,17 @@
 | 6     | Randi 1-q (full body) | 1-q, where q is false discovery rate of finding a functional connection between 2 neurons | -                                                                    | 0                         | 24075             | 1 - q > 0.95 means that a two neurons are functionally connected. There are 1310 neuron pairs with 1 - q > 0.95.                                                 |
 | 7     | Randi OCC (full body) | Number of stimulation trials performed on a neuron pair                                   | -                                                                    | 0                         | 24075             |                                                                                                                                                                  |
 
-### Papers
+### Acknowledgements
+This project would not exist without the hard work of: 
+Authors of the White et al connectome: White, J.G., Southgate, E., Thomson, J.N. & Brenner, S.
+Authors of the Witvliet et al connectome: Witvliet, D., Mulcahy, B., Mitchell, J.K., Meirovitch, Y., Berger, D.R., Wu, Y., Liu, Y., Koh, W.X., Parvathala, R., Holmyard, D., Schalek, R.L., Shavit, N., Chisholm, A.D., Lichtman, J.W., Samuel, A.D.T. & Zhen, M.
+Authors of the signal propagation dataset: Randi, F., Sharma, A.K., Dvali, S. & Leifer, A.M.
+Authors of the synapse polarity dataset: Fenyves, B.G., Szilágyi, G.S., Vassy, Z., Sőti, C. & Csermely, P.
+
+Special thanks to Sophie Dvali and Andrew Leifer for their correspondence and access to full-body C. elegans data.
+
 White et al - https://doi.org/10.1098/rstb.1986.0056
 Witvliet et al - https://doi.org/10.1038/s41586-021-03778-8
 Fenyves et al - https://doi.org/10.1371/journal.pcbi.1007974
 Randi et al - https://doi.org/10.1038/s41586-023-06683-4
-
-
 
